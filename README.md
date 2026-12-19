@@ -24,20 +24,9 @@
 
 
 
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>👨‍💻 About Me</h3>
-      <p>Passionate Full-Stack Developer with 1 years of experience transforming ideas into scalable, high-performance digital products. I specialize in backend systems, modern web architectures, and mentoring aspiring engineers.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎯 Core Focus</h3>
-      <p>🔹 <b>Full-Stack:</b> End-to-end web development.<br/>
-      🔹 <b>System Design:</b> Reliable & secure backends.<br/>
-      🔹 <b>DevOps:</b> CI/CD, AWS, and Cloud integrations.</p><br/>
-    </td>
-  </tr>
-</table> 
+<div align="center">
+  <img src="./assets/profile-cards.svg" alt="About Me and Core Focus" width="100%" />
+</div>
 
 <br/>
 
