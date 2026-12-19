@@ -24,9 +24,24 @@
 
 
 
-<div align="center">
-  <img src="./assets/profile-cards.svg" alt="About Me and Core Focus" width="100%" />
-</div>
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <sub><code>01 // PROFILE</code></sub>
+      <h3><img src="./assets/icons/terminal.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp; About Me</h3>
+      <p>Full-Stack Software Engineer at <b>NTechEdge</b> transforming ideas into scalable, high-performance digital products. Specialized in backend systems, modern web architectures, and mentoring engineers.</p>
+    </td>
+    <td width="50%" valign="top">
+      <sub><code>02 // ENGINEERING</code></sub>
+      <h3><img src="./assets/icons/target.svg" width="18" height="18" align="absmiddle" alt="" />&nbsp; Core Focus</h3>
+      <p>
+        <img src="./assets/icons/bullet.svg" width="9" height="9" align="absmiddle" alt="" />&nbsp; <b>Full-Stack:</b> End-to-end TypeScript, React &amp; Node.js apps.<br/>
+        <img src="./assets/icons/bullet.svg" width="9" height="9" align="absmiddle" alt="" />&nbsp; <b>System Design:</b> Reliable, scalable &amp; secure backends.<br/>
+        <img src="./assets/icons/bullet.svg" width="9" height="9" align="absmiddle" alt="" />&nbsp; <b>Cloud &amp; DevOps:</b> Docker, CI/CD, Nginx &amp; AWS pipelines.
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
