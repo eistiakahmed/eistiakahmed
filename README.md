@@ -27,19 +27,17 @@
 <table align="center" width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>About Me</h3>
-      <p>Full-Stack Software Engineer at <b>NTechEdge</b> transforming ideas into scalable, high-performance digital products. Specialized in backend systems, modern web architectures, and mentoring engineers.</p>
+      <h3>👨‍💻 About Me</h3>
+      <p>Passionate Full-Stack Developer with 1 years of experience transforming ideas into scalable, high-performance digital products. I specialize in backend systems, modern web architectures, and mentoring aspiring engineers.</p>
     </td>
     <td width="50%" valign="top">
-      <h3>Core Focus</h3>
-      <p>
-        <b>Full-Stack:</b> End-to-end TypeScript, React &amp; Node.js apps.<br/>
-        <b>System Design:</b> Reliable, scalable &amp; secure backends.<br/>
-        <b>Cloud &amp; DevOps:</b> Docker, CI/CD, Nginx &amp; AWS pipelines.
-      </p>
+      <h3>🎯 Core Focus</h3>
+      <p>🔹 <b>Full-Stack:</b> End-to-end web development.<br/>
+      🔹 <b>System Design:</b> Reliable & secure backends.<br/>
+      🔹 <b>DevOps:</b> CI/CD, AWS, and Cloud integrations.</p><br/>
     </td>
   </tr>
-</table>
+</table> 
 
 <br/>
 
