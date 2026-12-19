@@ -45,20 +45,20 @@
 
 <div align="center">
   <p><b>Languages & Frontend</b></p>
-  <a href="">
-    <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,tailwind" />
-  </a>
-  
-  <br/><br/>
-  <p><b>Backend & Databases</b></p>
-  <a href="">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,mongodb,postgres,redis,graphql" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=ts,js,py,go,dart,html,css,react,nextjs,redux,tailwind,vite,flutter" alt="Languages and Frontend Stack" />
   </a>
 
   <br/><br/>
-  <p><b>DevOps & Tools</b></p>
-  <a href="">
-    <img src="https://skillicons.dev/icons?i=aws,docker,git,github,postman,vscode,nginx,linux" />
+  <p><b>Backend, APIs & Databases</b></p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,prisma,postgres,mongodb,mysql,redis,graphql,supabase" alt="Backend, APIs and Databases Stack" />
+  </a>
+
+  <br/><br/>
+  <p><b>Cloud, DevOps, Testing & Tools</b></p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,nginx,linux,githubactions,git,github,jest,vitest,postman,vscode" alt="Cloud, DevOps, Testing and Tools Stack" />
   </a>
 </div>
 
