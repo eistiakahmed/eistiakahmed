@@ -92,6 +92,10 @@
   </picture>
 </p>
 
+<p align="center">
+  <img src="./assets/wave-footer.svg" alt="" width="100%" />
+</p>
+
 
 
 
